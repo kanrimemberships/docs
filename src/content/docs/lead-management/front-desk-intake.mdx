@@ -36,8 +36,11 @@ Submitting the form saves the registration and creates its waiver immediately wh
 template is available. For a child registration, the guardian is the signer and email recipient.
 
 Registration creates a Lead profile, or reuses a same-name lead and fills in missing details.
-It does not enroll the visitor in a program or create a subscription. Check the existing profile
-before adding a walk-in manually, especially if they already started the public Lead Page.
+By default, it does not enroll the visitor in a program. You can enable
+[enrollment after waiver signing](/lead-management/lead-page/configure-lead-page/#enroll-visitors-after-waiver-signing)
+to add an active program membership once the member or guardian signs. The profile stays a
+Lead, and no billing subscription is created. Check the existing profile before adding a
+walk-in manually, especially if they already started the public Lead Page.
 
 The signing mode decides whether an email is sent immediately. Inline and Email code modes first
 offer browser signing; an unsigned waiver becomes eligible for email recovery after 15 minutes.
@@ -62,6 +65,12 @@ finish later.
 An emailed intake link can already verify the matching email address. In that case, Kanri
 opens browser signing directly rather than requiring another code or sending the visitor away
 to wait for a second email, even if a different signing mode is selected in settings.
+
+The shared **Enroll in program after waiver signing** option also applies to emailed
+intake signup links, including links visitors request at the kiosk. If enabled, enrollment
+waits for the member or guardian to sign, but not for a staff witness. Existing memberships
+are left unchanged. Visitors can then use normal kiosk sign-in for eligible classes;
+subscription and payment rules still apply.
 
 ## Related guides
 
