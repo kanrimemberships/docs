@@ -32,6 +32,8 @@ export default defineConfig({
           collapsed: true,
           items: [
             { label: "All Updates", slug: "whats-new" },
+            { label: "December 11, 2026", slug: "whats-new/2026-12-11" },
+            { label: "November 16, 2026", slug: "whats-new/2026-11-16" },
             { label: "November 14, 2026", slug: "whats-new/2026-11-14" },
             { label: "November 5, 2026", slug: "whats-new/2026-11-05" },
             { label: "October 31, 2026", slug: "whats-new/2026-10-31" },
