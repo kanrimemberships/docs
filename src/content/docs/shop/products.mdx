@@ -82,6 +82,17 @@ To create a category, open **Product Categories**, select **New Category**, ente
 
 On a product page, select **Edit Product** to update its details, category, default price, or tax override. Use **Manage Options** to add combinations. Products without structured options can still use **New Variant** to add a named variant. Edit a variant to change its price, SKU, cost, or supplier. For products with options, its name comes from the chosen values. To remove an item, use its delete action. Kanri may prevent deletion when a variant is already used in a sale or purchase order.
 
+After saving an edit or inventory adjustment, Kanri returns you to the page
+where you opened the action, keeping its search filters and page number.
+Select **Cancel** to return without saving. For example, adjusting a variant
+from **Inventory** returns you to Inventory, while adjusting it from a product
+page returns you to that product. Deleting a product from its own page returns
+you to the product list instead.
+
+To correct several counts together, select **Bulk Edit Stock** and enter the
+new counts for the variants you counted. See
+[Update several stock counts together](/shop/inventory/#update-several-stock-counts-together).
+
 Kanri also prevents deleting a variant fixed in a live bundle, or the last
 available variant of a component whose choice is made when selling. Remove or
 replace that bundle component first.

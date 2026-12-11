@@ -29,13 +29,46 @@ The event name is a stable identifier, such as `member.create`; the label is the
 name, such as **Member Create**. The builder's selector is authoritative if its available
 choices ever differ from this page.
 
+## Interaction events
+
+For the updated [interaction system](/members/interactions/):
+
+| Choice | When it is used |
+|---|---|
+| **Member Interaction Submitted** | A new interaction, reply, correction, or error marker is submitted. Applies to staff pages, attendance kiosk, and permitted external assistants. |
+| **Member Interaction Create** | Existing triggers using this choice also match new submissions for compatibility. |
+| **Member Interaction Retagged** | An interaction's assigned tags change, without rewriting the original entry. |
+| **Interaction Tag Changed** | An administrator creates, renames, or archives a catalogue tag. |
+| **Interaction Category Policy Changed** | An administrator changes a category's extra permission requirements. |
+
+**Member Interaction Update** and **Member Interaction Delete** remain selectable
+legacy choices. Ordinary updated interaction screens do not edit or delete the
+original record, so do not use these choices to detect corrections or retagging.
+Each workflow watches its chosen event; compatibility matching does not log a
+second submission.
+
+Adding a participant does not grant access. Interaction-based workflows retain
+the workflow creator's current role and category restrictions. Check
+[run history](/workflows/run-history/) when access changes prevent a run from
+continuing.
+Interaction workflows also require the
+[broader creator permissions](/workflows/triggers/#interaction-submissions)
+used to protect saved workflow results.
+
 ## Complete selectable catalog
 
 The catalog below is generated from Kanri's event definitions. Security and audit-only events
 are excluded because they cannot trigger workflows. Categories are based on the event-name
 prefix.
 
-{/* BEGIN GENERATED WORKFLOW EVENT CATALOG */}### Selectable events (350)
+{/* BEGIN GENERATED WORKFLOW EVENT CATALOG */}### Selectable events (372)
+
+#### Admin
+
+| Event name | Label shown in the selector |
+|---|---|
+| `admin.school.create` | Admin School Create |
+| `admin.school.owner_invitation.reissue` | Admin School Owner Invitation Reissue |
 
 #### Administrative fees
 
@@ -350,6 +383,18 @@ prefix.
 | `intake.settings.update` | Intake Settings Update |
 | `intake.waiver_link.send` | Intake Waiver Link Send |
 
+#### Interaction Category
+
+| Event name | Label shown in the selector |
+|---|---|
+| `interaction_category.policy_changed` | Interaction Category Policy Changed |
+
+#### Interaction Tag
+
+| Event name | Label shown in the selector |
+|---|---|
+| `interaction_tag.changed` | Interaction Tag Changed |
+
 #### Inventory
 
 | Event name | Label shown in the selector |
@@ -371,6 +416,7 @@ prefix.
 | `invoice.open` | Invoice Open |
 | `invoice.void` | Invoice Void |
 | `invoice.paid` | Invoice Paid |
+| `invoice.delete` | Invoice Deleted |
 | `invoice.revert` | Invoice Revert |
 | `invoice.update` | Invoice Update |
 | `invoice.import` | Invoice Import |
@@ -405,6 +451,7 @@ prefix.
 | `kiosk.booking.attend` | Kiosk Booking Attend |
 | `kiosk.booking.no_show` | Kiosk Booking No Show |
 | `kiosk.email_waiver_link_setting.update` | Kiosk Email Waiver Link Setting Update |
+| `kiosk.allow_interactions_setting.update` | Kiosk Allow Interactions Setting Update |
 
 #### Kiosk Birthday Video
 
@@ -502,6 +549,8 @@ prefix.
 | `member_interaction.create` | Member Interaction Create |
 | `member_interaction.update` | Member Interaction Update |
 | `member_interaction.delete` | Member Interaction Delete |
+| `member_interaction.submitted` | Member Interaction Submitted |
+| `member_interaction.retagged` | Member Interaction Retagged |
 
 #### Member notes
 
@@ -602,6 +651,15 @@ prefix.
 | `product.create` | Product Create |
 | `product.update` | Product Update |
 | `product.delete` | Product Delete |
+| `product.archive` | Product Archive |
+| `product.restore` | Product Restore |
+
+#### Product Bundle Item
+
+| Event name | Label shown in the selector |
+|---|---|
+| `product_bundle_item.add` | Product Bundle Item Add |
+| `product_bundle_item.remove` | Product Bundle Item Remove |
 
 #### Product categories
 
@@ -624,6 +682,8 @@ prefix.
 | `product_variant.create` | Product Variant Create |
 | `product_variant.update` | Product Variant Update |
 | `product_variant.delete` | Product Variant Delete |
+| `product_variant.archive` | Product Variant Archive |
+| `product_variant.restore` | Product Variant Restore |
 
 #### Programs
 
@@ -804,6 +864,12 @@ prefix.
 | `shift_offer.approve` | Shift Offer Approve |
 | `shift_offer.reject` | Shift Offer Reject |
 
+#### Signup Enrollment
+
+| Event name | Label shown in the selector |
+|---|---|
+| `signup_enrollment.settings.update` | Signup Enrollment Settings Update |
+
 #### Subscriptions
 
 | Event name | Label shown in the selector |
@@ -865,6 +931,13 @@ prefix.
 | `website.page_delete` | Website Page Deleted |
 | `website.blog_post_publish` | Website Blog Post Published |
 | `website.blog_post_delete` | Website Blog Post Deleted |
+| `website.studio_ready` | Website Studio Ready |
+| `website.ai_platform_policy_updated` | Website AI Platform Policy Updated |
+| `website.ai_school_policy_updated` | Website AI School Policy Updated |
+| `website.usage_recorded` | Website Usage Recorded |
+| `website.entitlement_grace_started` | Website Entitlement Grace Started |
+| `website.hosting_suspended` | Website Hosting Suspended |
+| `website.hosting_restored` | Website Hosting Restored |
 
 #### Workflows
 

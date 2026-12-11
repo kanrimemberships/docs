@@ -1,70 +1,347 @@
 ---
 title: Interactions
-description: How to log permanent interaction records on a member's profile.
+description: Record staff interactions with categories, tags, participants, and occurrence times.
 ---
 
 import { LinkCard, CardGrid } from "@astrojs/starlight/components";
 
-**Interactions** are a permanent, timestamped log of things that happened with or about a member. Once saved, an interaction cannot be edited or deleted.
+**Interactions** record things that happened with or about students: class observations,
+incidents, family calls, billing discussions, and other conversations worth keeping.
+A single interaction can include several students and the staff involved.
+Use the school-wide **Interactions** page for your team's history, or a member's
+**Interactions** tab for records linked to that student.
 
-Use interactions for anything you'd want to stand up as evidence or reference later: incidents, phone calls, contract discussions, warnings, complaints, and any other event that should be recorded formally.
+:::note[Updated screens]
+This guide covers the updated interaction screens. If your school still shows the
+older screen, continue using the member's **Interactions** tab until the update
+is available. This guide does not announce a release date.
+:::
+
+Once submitted, the original text, participants, category, occurrence time, and
+attachments cannot be edited or deleted. Follow-ups and corrections are separate
+linked entries. Tags can be changed without rewriting the original record.
 
 ## Interactions vs notes
 
 | | Interactions | Notes |
 |---|---|---|
 | **Purpose** | Record events that happened | Store ongoing information to remember |
-| **Editable?** | No, permanent once saved | Yes, staff can edit the title or text |
+| **Editable?** | Original stays permanent; add follow-ups or change tags | Yes, staff can edit the title or text |
 | **Examples** | "Called member re: late payment", "Injury incident report" | "Allergic to peanuts", "10% discount agreed" |
 
 If you're writing something down because it happened and you want a record of it, use an interaction. If you're writing it down as a reminder for the future, use a [note](/members/notes/).
 
-## Log an interaction
+## Before you start
 
-1. Open the member's profile.
-2. Go to the **Interactions** tab.
-3. Click **New Interaction**.
-4. Enter a **Title**, such as "Phone call" or "Incident report".
-5. Enter the **Note** with the full details of what happened.
-6. Click **New Interaction** to save.
+You need **View Members (Full)** to read interactions and **Create Member
+Interactions** to record them. Categories can require additional permissions.
+Ask a school administrator to check your [role](/settings/roles/) if an option
+is missing.
 
-Both the title and note are required. The interaction is immediately saved with a timestamp and the name of the staff member who created it.
+Use your school's staff pages on your phone or computer. Keep an internet
+connection while saving drafts, uploading files, and submitting.
 
-:::caution
-Once saved, an interaction cannot be edited or deleted. Think carefully before saving. If you need to correct it, add a reply interaction with the correction.
+## Record an interaction
+
+1. Open **Interactions** and click **New interaction**. You can also start from
+   a member's **Interactions** tab.
+2. Choose a category and describe what happened.
+3. Use **+ Add** beside **Students**, **Contacts**, and **Staff** to search for
+   and select the people involved. Selected people appear as badges. Use the
+   remove button on a badge to remove a selection.
+4. Choose **Edit** beside **When** to open the time and details menu. Check
+   **Occurrence start** and add an end time for an event that lasted over a
+   period of time. Add a title if useful; otherwise Kanri supplies a title.
+5. Use **+ Add** beside **Tags** to add labels. Use **+ Add** beside
+   **Attachments** to open the file options.
+6. Review the complete entry and click **Submit interaction**.
+
+On a wider screen, the people, tags, attachments, and time are beside the note.
+On a phone, they appear below it.
+
+An interaction needs at least one student from the selected school. Selecting
+several students creates one shared record, not a copy for each student.
+The note is required and can contain up to 20,000 characters. An optional title
+can contain up to 200 characters.
+Staff participants are the people involved; the author is the person recording
+the entry. Adding someone does not give them access or send them a notification.
+Staff who manage schedules can also select related classes and sessions under
+**Classes** and **Sessions**.
+
+Type `@` in the note to search for a student, contact, staff member, class, or
+session. Select a suggestion to mention it. People become participants, and
+classes or sessions become linked context. If matching suggestions share a name,
+the mention includes its type, such as **member** or **staff**. Editing a mention removes its
+formatting. Its selection remains among the linked people or classes until you
+remove it.
+
+:::caution[Urgent does not send an alert]
+In this first update, **Urgent** only marks the record. It does not notify anyone
+or request an acknowledgment. Follow your school's normal urgent-contact process.
 :::
 
-## Reply to an interaction
+### Check the time something happened
 
-You can add a follow-up entry to an existing interaction. For example, if you logged a missed payment call, you could reply when the payment is resolved.
+The occurrence time describes when the event happened. The recorded time describes
+when the entry was submitted. For example, a family call yesterday can be recorded
+today without changing when it happened.
 
-1. Open the member's profile and go to the **Interactions** tab.
-2. Click the interaction you want to follow up on.
-3. Click **Reply**.
-4. Enter a title and note for the follow-up.
-5. Click **New Interaction** to save the reply.
+Times use the school's displayed timezone, which may differ from your phone.
+For an overnight event, choose the following date for its end. The end must be
+later than the start.
 
-The reply is saved as a new interaction linked to the original. Both are visible in the interactions list, and the reply shows "Replying to: [original title]" on its detail page.
+When a daylight-saving change repeats a local time, choose the matching
+**Start UTC offset** or **End UTC offset**. A time skipped by a clock change
+cannot be used.
 
-## Viewing interaction history
+Older entries may say their occurrence time is unknown. Their recorded time is
+still available; Kanri does not assume the event happened when it was written down.
 
-Go to the member's **Interactions** tab to see all interactions in chronological order. Each entry shows the title, date, and the staff member who logged it.
+### Continue an unfinished entry and add files
 
-Click any entry to view the full note.
+On staff pages, your unfinished entry saves privately as you work. **Back** saves
+pending changes before leaving. Return to the same new interaction or reply to
+continue where you left off, even on another device. Each place keeps one unfinished
+entry. A reply, correction, and error marker on the same interaction share that
+entry. Use **Discard draft** to start over.
 
-## Who can see interactions
+Unfinished entries are not submitted interactions and are not shared with other
+staff. Your current permissions still apply when reopening them. Leaving before
+saving finishes or losing your connection can leave recent edits unsaved; check
+for an error and do not treat an unconfirmed save as a backup. If the same entry
+changes elsewhere, copy any unsaved text before reloading it.
 
-Viewing interactions requires the **View Members (Full)** permission. Creating interactions requires the **Create Member Interactions** permission. Check your [role settings](/settings/roles/) if you can't see or create interactions.
+If an unfinished entry cannot be loaded, you can retry or use **Discard draft**
+to remove the saved entry after confirming. Copy any unsaved text first.
 
-Interactions are never visible to the member through the [member portal](/member-portal/).
+Under **Attachments**, choose files, use **Camera** on a supported device, or
+choose **Browse student gallery**. Wait for uploads to finish and resolve any
+upload errors before submitting. Files remain subject to the interaction's access
+rules. Attaching an existing gallery file does not make an otherwise shared file
+private.
 
-## Good examples of interactions to log
+Remove an attachment's badge before submitting if it should not be included.
+Once submitted, attachments stay with the original entry. If a selected person
+or file is shown as unavailable, review that selection rather than assuming it
+was removed.
 
-- A phone call discussing a late payment or renewal
-- A meeting where a contract or exception was agreed upon
-- An incident during class (injury, conflict, behaviour concern)
-- A warning issued to a member
-- Any in-person conversation you want on record
+## Record an interaction from an attendance kiosk
+
+The attendance kiosk uses the same category, note, and details layout with
+larger touch controls. It is a staff entry screen, not a way for members or
+families to read interactions.
+
+An administrator must first turn on **Allow interactions from attendance view**
+under [Settings > Behaviors](/settings/behaviors/kiosk-behaviors/). It is off by
+default. Your normal interaction and category permissions still apply.
+
+1. Open the student's attendance card and choose **New interaction**.
+2. Choose a category and describe what happened.
+3. Use **+ Add** to select other people, tags, or attachments. The student whose
+   card you opened remains included.
+4. Choose **Edit** beside **When** if you need to change the occurrence time,
+   add an end time or title, or mark the entry urgent.
+5. Check the selected school and participants, then choose **Submit interaction**.
+
+To attach a photo, choose **+ Add** beside **Attachments**, then **Camera**.
+Allow camera access, frame the photo in the live preview, and choose
+**Capture Photo**. If several cameras are available, choose the one you need.
+**Cancel** closes the camera without adding a photo. Camera photos become
+interaction attachments; they do not replace the student's profile photo.
+You can also choose **Upload files**. Gallery browsing is not available here.
+
+If the camera cannot open, check your browser's camera permission and use a
+secure connection. You can upload a file instead. Wait for uploads to finish
+before saving and closing or submitting.
+
+### Leave or resume a kiosk entry
+
+**Save and close** saves the unfinished entry before closing. It does not submit
+the interaction. When you return to that student's entry as the same staff
+member, Kanri restores your saved work. Other staff do not see your draft.
+Routine saved/unsaved messages are not shown, but errors remain visible.
+
+If saving fails, the editor stays open. Check the error and choose **Save and
+close** again, or continue editing. **Close without saving** leaves without
+saving your latest changes; copy anything you need before using it.
+
+To start over, choose **Discard unfinished entry**, then **Discard entry**.
+Choose **Keep editing** to cancel. Discarding removes the unfinished entry,
+not any already submitted interaction.
+
+:::caution[Shared-device privacy]
+The editor closes and clears the entry from the screen after two minutes without
+activity, including when the camera is open. Recent changes may not have reached
+Kanri. Use **Save and close** before handing the device to someone else; do not
+rely on inactivity closure to save your work.
+:::
+
+## Choose categories and tags
+
+Categories control access. Your school can add permission requirements, but
+cannot remove each category's baseline protection.
+
+| Category | Typical use | Extra baseline permissions |
+|---|---|---|
+| General | Class observations and everyday staff records | None |
+| Incident | Injuries, conflicts, and other sensitive incidents | Manage Members |
+| Family | Calls and conversations with parents or contacts | None |
+| Billing | Payment and billing discussions | View Billing to read; Manage Billing to record |
+
+You still need the normal interaction permissions in every category.
+Promotions are not recorded through a promotion category in this update.
+
+**Tags** are your school's own labels, such as "Follow-up" or "Trial class".
+An interaction can have several tags. Tags organize records; they do not
+restrict who can read them. Keep private details out of tag names because the
+tag catalogue is shared with staff who can use interactions.
+
+Open an interaction and use **Edit tags > Save tags** to update its labels.
+You need permission to create interactions in that category, not just permission
+to read it. You do not need **Manage Settings** to assign existing tags.
+The change is recorded without altering the original note.
+
+### Manage the school's tags
+
+You need **Manage Settings** to open **Settings > Interactions** and manage the
+tag catalogue. **Manage Members** alone does not grant this access.
+
+1. Open **Settings > Interactions**.
+2. In **Tags**, choose **+ Add tag**, enter a name, and choose **Create tag**.
+3. To rename a tag, choose **Edit** beside it, change **Tag name**, and choose
+   **Save**. Choose **Cancel** to leave it unchanged.
+4. To stop using a tag, choose **Edit**, then **Archive**, and confirm.
+
+Names must be nonempty and no longer than 100 characters. Renaming keeps
+existing assignments. Archiving removes the tag from new selections but keeps
+it on past entries. If you remove an archived tag from an interaction, you cannot
+add it back. The current settings screen does not restore archived tags.
+
+### Set additional category permissions
+
+On the same **Settings > Interactions** page, use **Category permissions** to
+add requirements for each fixed category. You cannot create custom categories
+or remove the baseline protections listed above.
+
+1. Choose **Edit** beside a category.
+2. Review **Required to view** and **Required to create**.
+3. Select any **Extra to view (also required to create)** and **Extra to create**
+   permissions your school needs.
+4. Choose **Save** for that category, or **Cancel** to discard its changes.
+
+Staff must have every required permission, not just one of the checked choices.
+Extra viewing requirements also apply when creating, replying, correcting, or
+changing tags. Tightening access can hide existing records and drafts from
+staff who no longer qualify; it does not delete them.
+
+Choosing **Edit** on another category switches the open editor and keeps your
+unsaved selections in the page. Each category must be saved separately.
+Leaving or reloading the page loses unsaved selections.
+
+## Find interaction history
+
+Open **Interactions** for the school-wide view, or use a member's **Interactions**
+tab. Both feeds group entries by the day they occurred, with older
+entries whose occurrence time is unknown in a separate group. Use **Group by
+date** to switch to the day they were recorded. Point to, focus, or tap an
+occurrence time to see when it was recorded. When available, select a mention
+to open that person's page, class, or the session's schedule. Select an
+interaction's title to open it, or its category badge if it has no custom title. Search
+or choose a category above the feed. Open **More filters** to filter by staff
+participant, tag, or dates; the school-wide view can also filter by student.
+The member view only shows that member's records. Only records you are allowed
+to read appear.
+
+Date filters normally use occurrence time. Select **Filter recorded time instead
+of occurrence** when looking for entries submitted during a particular period.
+**My notes today** shows entries you authored and recorded today, not every
+entry that lists you as a participant.
+
+Choose **Group by tag** to review labels. A record with several tags can appear in
+several groups; the displayed group counts describe the current page, not
+separate interactions. Use **Previous** and **Next** for more history.
+
+Choose **Download CSV** when you need a permitted,
+filtered copy of the current view, including all matching pages. Treat an
+exported file as private school information and store it securely.
+
+On an interaction's page, the conversation is beside its people, tags, time
+and attachments on a wide screen. On a phone, the details appear below the
+conversation. Point to, focus, or tap an occurrence time to see when it was
+recorded.
+The author is shown separately from **Staff participants**. A **Source** value
+may identify a connected assistant. An unverified client name is supplied by
+that client, not proof of its identity or approval by Kanri.
+
+Use **Next replies** to read later follow-ups and **First replies** to return
+to the start. Only follow-ups you are currently allowed to read appear.
+
+## Add a follow-up or correction
+
+1. Open the original interaction.
+2. Write a follow-up in the reply box, or choose **Add correction** below it
+   to correct your entry.
+3. In the composer below the conversation, describe what changed or what was
+   incorrect.
+4. Review the details and choose **Reply** or **Add correction**.
+
+Open **People, attachments and other details** to review or change the reply's
+details. The section starts closed, including when you return to a draft.
+Follow-ups retain the original interaction's category and people; you can add
+other people but cannot use a reply to remove the original participants.
+Switching between a reply, correction, and error marker keeps your draft text
+and attachments. Kanri asks you to confirm the switch when the entry has content.
+
+The original stays intact. The conversation shows follow-ups in the order they
+were recorded, including replies to other replies. Each entry records its own
+author and submission time. Correcting someone else's entry requires member-management permission.
+Managers can use **Flag as entered in error** below the reply box to explain
+why an entry was entered in error. Confirming flags the entry without deleting
+or changing it.
+
+## Keep staff records private
+
+Interactions are never visible to members or guardians through the
+[member portal](/member-portal/). Being linked as a participant does not grant
+access. Connecting a visitor to an attendance session does not grant access
+to their private records at another school.
+
+An [external assistant](/settings/external-assistants/) needs separate consent
+and school access before it can create interactions, add follow-ups or change
+tag assignments. Its access never replaces your current role or category
+permissions.
+
+## Use interactions with workflows
+
+An interaction submitted by staff, the attendance kiosk, or an enabled external
+assistant can start a matching [event-triggered workflow](/workflows/triggers/#action-event-occurs).
+Choose **Member Interaction Submitted** for a new submission trigger. Replies,
+corrections, and error markers are submissions too, so filter for the entries
+you intend to process.
+
+Existing **Member Interaction Create** triggers also match new submissions.
+This compatibility does not create a second interaction. Original text cannot
+be updated or deleted, so do not expect **Member Interaction Update** or
+**Member Interaction Delete** to fire when adding a correction or changing tags.
+See the [interaction event reference](/workflows/reference/trigger-events/#interaction-events)
+for the relevant choices.
+
+Workflow access does not bypass category permissions. Review the workflow
+creator's current access and its [run history](/workflows/run-history/) when a
+run cannot read an interaction. Workflows referencing interactions require
+broader permissions than ordinary reading:
+[review the workflow requirements](/workflows/triggers/#interaction-submissions)
+before deploying one.
+
+## If something is missing or fails
+
+| What you see | What to check |
+|---|---|
+| No **New interaction**, category, or **Edit tags** option | Ask an administrator to review your role and that category's requirements. Kiosk entry also needs its school setting enabled. |
+| A record or draft is no longer available | Confirm the selected school and your current permissions. A participant link does not grant access. |
+| An unfinished entry changed elsewhere | Copy unsaved text before reloading. Kanri rejects stale saves rather than overwriting another version. |
+| A file upload fails | Keep the entry open, check your connection and file selection, and retry. Do not submit until the intended attachments appear. |
+| A class or session is missing | Check your schedule permissions and the school's enabled features. Linking a session does not mark attendance. |
 
 ## Next steps
 

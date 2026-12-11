@@ -65,6 +65,34 @@ for the complete selectable list, and test that the intended operation actually 
 The event trigger fires for *every* matching event, including changes made by staff or automated processes. If a member's record is updated frequently, a workflow on "Member Update" could create many runs. Add a [Branch step](/workflows/steps/#branch) right after the trigger to filter down to the cases you care about.
 :::
 
+### Interaction submissions
+
+Choose **Member Interaction Submitted** for a workflow that responds to a
+submitted [interaction](/members/interactions/). Staff-page, attendance-kiosk,
+and permitted external-assistant submissions use this event. Replies,
+corrections, and error markers are also submissions; use conditions to select
+the entries your workflow should handle.
+
+Existing **Member Interaction Create** triggers continue to match these
+submissions. Changing assigned tags uses **Member Interaction Retagged**, not
+an update to the original text. The original interaction is permanent, so a
+correction does not emit **Member Interaction Update** or **Member Interaction
+Delete**. See [Interaction events](/workflows/reference/trigger-events/#interaction-events).
+
+Use the **Member Interaction** record type when working with the submitted
+interaction itself. A shared record linked to several students is still one
+interaction, not a separate submission for each student. Access remains limited
+by the workflow creator's current role and category permissions.
+
+Workflows referencing interactions require their creator to retain **View
+Members (Full)**, **Create Member Interactions**, **Manage Members**, **View
+Billing**, and **Manage Billing**, in addition to the workflow's other required
+permissions. This is stricter than reading one category directly because saved
+workflow results may contain sensitive interaction information. If the creator
+loses required access, an automated run can fail rather than continue with
+broader background access. Review the [run history](/workflows/run-history/)
+and creator's role before retrying.
+
 ---
 
 ## Condition Becomes True
@@ -121,11 +149,10 @@ alarm; processing depends on the background date check.
 - 7 days before a subscription's end date → send a renewal reminder.
 - 1 day after a membership's last promotion → send a congratulations message.
 
-:::caution[Full dates, not annual anniversaries]
-This trigger uses the full stored date, including its year. It does not turn a date of birth
-into an annual birthday reminder. Do not rely on the Birthday Reminder Note preset for yearly
-birthday automation in the current beta.
-:::
+For **Member** workflows, **Birthday** repeats each year. February 29 birthdays are observed
+on February 28 in non-leap years. Other date fields use the full stored date, including its year.
+Existing birthday workflows use this annual behavior too. Kanri catches up dates missed since
+the previous daily check, but does not run for older missed birthdays.
 
 :::tip
 This trigger fires once per record per day — you can't accidentally trigger it twice for the same date.

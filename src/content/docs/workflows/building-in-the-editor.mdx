@@ -35,7 +35,7 @@ Templates currently available include:
 | Template                          | Category      | What it does                                                                                 |
 | --------------------------------- | ------------- | -------------------------------------------------------------------------------------------- |
 | Welcome New Member                | Members       | Adds a welcome note whenever a new member is created                                         |
-| Birthday Reminder Note            | Members       | Birthday-themed note using the stored full birth date, not an annual reminder |
+| Birthday Reminder Note            | Members       | Adds a birthday reminder note each year |
 | Promote to Next Level             | Members       | Manual workflow — select a membership and promote it to the next belt or level               |
 | New Member — Lead vs. Full Member | Members       | When a member is created, adds a follow-up note for leads or a welcome note for full members |
 | Weekly New Lead Follow-Up         | Communication | Every Monday, adds a follow-up note to every new lead that hasn't been contacted yet         |
@@ -46,11 +46,8 @@ Templates currently available include:
 A template is a starting point. Creating it saves a draft, not a live workflow. Review the
 trigger and every step, then save and publish only when ready.
 
-:::caution[Birthday preset limitation]
-The Birthday Reminder Note preset selects **Birthday**, but date-field triggers use the full
-stored date, including its year. Do not publish it expecting yearly birthday notes.
-See [date-trigger limitations](/workflows/triggers/#scheduled-time-field-due).
-:::
+The Birthday Reminder Note preset selects **Birthday**, which repeats each year.
+See [date triggers](/workflows/triggers/#scheduled-time-field-due) for leap-day behavior.
 
 ---
 

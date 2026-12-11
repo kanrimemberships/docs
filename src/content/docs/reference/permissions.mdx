@@ -11,7 +11,7 @@ Roles control which areas of your school staff can view or manage. The role edit
 |---|---|
 | View Members (Basic) | View basic member information. |
 | View Members (Full) | View full member information. This includes basic member access. |
-| Create Member Interactions | Add interaction records to member profiles. This also includes full and basic member access. |
+| Create Member Interactions | Submit interactions and follow-ups, subject to category permissions. This also includes full and basic member access. |
 | Promote Memberships | Promote a member's membership level. This also includes basic member access. |
 | Manage Members | Manage member profiles. This also includes full and basic member access, interactions, and promotions. |
 | View Programs | View programs. |
@@ -23,7 +23,7 @@ Roles control which areas of your school staff can view or manage. The role edit
 
 | Permission | What it allows |
 |---|---|
-| Manage Settings | Change school settings. |
+| Manage Settings | Change school settings, including the interaction tag catalogue and additional category permissions. |
 | Manage Roles | Create and manage roles and staff access. This also includes Manage Settings. |
 | Manage Schedules | Create and manage schedules. |
 | Access Kiosk | Access the kiosk tools available to staff. |
@@ -75,8 +75,39 @@ Some management permissions include their related view permission. The role edit
 
 School owners have owner-level access. For other staff, create roles around specific jobs and grant only the permissions needed. If a permission is missing from the editor, the related feature may not be enabled for the school.
 
+## Interaction access
+
+[Interactions](/members/interactions/) have fixed categories with baseline
+requirements. Schools can add requirements under
+[Settings > Interactions](/members/interactions/#set-additional-category-permissions)
+but cannot remove the baseline protections.
+
+| Action | Required access |
+|---|---|
+| Read General or Family | View Members (Full), plus the category's extra viewing requirements. |
+| Record General or Family | Read access and Create Member Interactions, plus extra creation requirements. |
+| Read or record Incident | The relevant access above, plus Manage Members. |
+| Read Billing | View Members (Full) and View Billing, plus extra viewing requirements. |
+| Record Billing | Billing read access, Create Member Interactions, and Manage Billing, plus extra creation requirements. |
+| Reply or change an interaction's assigned tags | Permission to record in its category. Manage Settings is not required to assign existing tags. |
+| Correct an entry | Permission to record in its category, and either be its author or have Manage Members. |
+| Flag an entry as entered in error | Permission to record in its category and Manage Members. |
+| Create, rename, or archive tags; change category requirements | Manage Settings. |
+
+Extra viewing requirements also apply to creation. Staff must have all selected
+requirements. Being listed as a student, contact, or staff participant does not
+grant access. Neither **View Event Log** nor permission to manage workflows
+overrides an interaction's category protection.
+
+Kiosk entry also requires the school to enable
+[attendance-kiosk interactions](/settings/behaviors/kiosk-behaviors/).
+[External assistants](/settings/external-assistants/#allow-an-assistant-to-manage-interactions)
+need separate consent and school approval; those controls do not replace the
+connected staff member's permissions.
+
 ## Next steps
 
+- [Record and manage interactions](/members/interactions/)
 - [Create a Custom Role](/settings/roles/create-role/)
 - [Invite a Staff Member](/settings/roles/invite-staff/)
 - [Manage Role Users](/settings/roles/manage-role-users/)

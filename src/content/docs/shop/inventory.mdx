@@ -34,9 +34,57 @@ Use an adjustment to correct a count or record a change that did not come throug
 
 The quantity must be nonzero and cannot reduce on-hand stock below zero.
 
+You can also open the adjustment from a variant list or the **Inventory**
+table. Saving returns you to the page where you started, with its filters and
+page number intact. Select **Cancel** to return without changing stock.
+
 Use adjustments for a stocktake correction, damaged stock, or another change that was not already recorded by a shop transaction. For example, enter **-1** with a reason such as "damaged during storage" to remove one unsellable item. Do not use a manual adjustment to record a supplier delivery or a customer return. Those have their own workflows and keep the supplier or sale history connected to the quantity change.
 
 Open **Inventory**, then **Adjustments** to review previous changes. The list identifies the product, variant, adjustment type, quantity, supplier when relevant, reason, and date. You can export the adjustments table to CSV. Use [Purchase Orders](/shop/purchase-orders/) to add stock received from a supplier.
+
+## Update several stock counts together
+
+Use **Bulk Edit Stock** after counting items on hand. You need permission to
+manage products, and JavaScript must be enabled in your browser.
+
+1. Open **Shop**, then **Inventory**, and select **Bulk Edit Stock**.
+2. Enter a product or category filter if you want a smaller group, then select
+   **Filter**. Variants appear together under their product.
+3. Compare **On Hand** with your physical count.
+4. Enter the count in **New Stock** only for variants you want to update.
+   Leave other fields blank. Enter **0** if you have none of that variant.
+5. Review **Change**, which shows how much will be added or removed.
+   Entering a number selects that row. Clear its checkbox to exclude it.
+   Use **Select product** or **Clear product** to change a whole group's
+   selection.
+6. Add a shared reason, such as "December stocktake".
+7. Select **Save Stock Changes**.
+
+For example, if **On Hand** is 8 but you count 6 uniforms, enter **6** in
+**New Stock**. Kanri records a change of **-2**. A blank field does not mean
+zero, and a count matching On Hand creates no adjustment. Selection alone
+does not change stock.
+
+You can also open **Bulk Edit Stock** from Products, a category's products,
+or a product's detail or variant list. Product and category entry points
+narrow the editor to that group. Saving returns you to the page where you
+started; **Cancel** leaves stock unchanged.
+
+:::caution
+If stock changes while you are counting, Kanri shows the updated count and
+asks you to review your entry. If any submitted entry is invalid or out of
+date, none of the batch is saved. Check the messages and counts before
+submitting again. If a variant is no longer available, explicitly exclude
+that entry before saving the remaining counts.
+:::
+
+Only active products that track inventory appear. A bundle has no separate
+stock count; update its component variants instead.
+
+The editor shows up to 1,000 variants per page. Use **Previous** and **Next**
+to reach more variants. Save the counts on your current page before changing
+pages or filters. Kanri asks for confirmation if moving away would discard
+entered counts.
 
 ## Handle low or reserved stock
 

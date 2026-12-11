@@ -3,7 +3,9 @@ title: Promotions Report
 description: How to use the Promotions report to find members who are ready to be promoted to the next level.
 ---
 
-The Promotions report helps you find active memberships that may be ready for the next level. It shows each member's program, current and next levels, next promotion date, qualifying class count, and last attendance. A date based on a scheduled grading is labeled **(grading)**.
+The Promotions report helps you find active memberships that may be ready for the next level. It shows each member's program, current and next levels, next promotion date, qualifying class count, and last attendance. A date based on a scheduled grading is labeled **(grading)**. If no grading date is available but the level has a minimum-days requirement, the report shows that date labeled **(+ next grading)**.
+
+The **(+ next grading)** date is a minimum-days threshold, not a scheduled grading date. It does not by itself mean the member can be promoted. A grading still needs to be scheduled, and the member must meet any class requirement.
 
 The report includes memberships with a next level and at least one promotion requirement. A member must meet every applicable requirement to be eligible today. If the program [keeps level requirements](/programs/edit-program/#keep-level-requirements-until-next-promotion), an existing membership can still follow its earlier requirements and next-level destination.
 
@@ -19,10 +21,11 @@ For example, a level may require **20 classes** and **60 days**. A member who ha
 
 Choose a date in **Eligible by**, then select **Search**. This checks date-based eligibility by that cutoff date, but does not check the minimum class requirement. Review the **Classes** column before promoting anyone.
 
-The cutoff uses the same next-promotion date displayed in the report. For a
-grading currently inside its window, that date is no earlier than today and
-the member's minimum-days threshold. A cutoff before that displayed date
-does not match.
+For a scheduled grading currently inside its window, the displayed date is no
+earlier than today and the member's minimum-days threshold. If no grading date
+is available, the displayed **(+ next grading)** date only shows when the
+minimum-days requirement is met. It does not make the membership eligible by
+that cutoff. A cutoff before a displayed scheduled-grading date does not match.
 
 An ended grading with rollover disabled can remain the member's applicable
 grading until they are promoted or excluded. For a held member with no
