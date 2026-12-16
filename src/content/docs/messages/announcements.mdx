@@ -1,0 +1,141 @@
+---
+title: Publish Announcements
+description: Share school updates in the member portal, with optional email and text notifications.
+---
+
+Announcements keep school updates available in the [member portal](/member-portal/).
+Use them for holiday closures, timetable changes, or upcoming school events.
+Unlike a [broadcast](/messages/send-a-broadcast/), an announcement stays available
+for eligible members to read after its notifications have been sent.
+
+## Before you start
+
+You need **Manage Messages** permission and access to your school's communication
+features. Ask someone who manages [staff roles](/settings/roles/) if you cannot
+create announcements.
+
+Email and text notifications use your school's usual messaging allowance and
+usage charges. Text messages also require a working
+[school phone number](/settings/branding/phone-number/).
+Publishing without notifications does not send an email or text.
+
+## Create an announcement
+
+1. Select **Announcements** below **Home** in the sidebar, then select
+   **Create announcement**.
+2. Under **Audience**, leave the selection empty for all members. To narrow the
+   audience, choose **Change**, then select the [programs](/programs/) and
+   [groups](/groups/) it applies to.
+3. Enter a **Title** and write your message.
+4. Under **Send a notification**, choose **Email**, **SMS**, both, or neither.
+5. Select **Save draft** or **Publish now**. To publish later, select
+   **Schedule...**, choose a date and time, then select **Schedule announcement**.
+
+Neither notification channel is selected initially. Use the school's time zone
+when scheduling. A draft is visible to staff only.
+A scheduled announcement stays hidden from members until it is published.
+If a daylight-saving change makes the chosen local time ambiguous or unavailable,
+choose another time.
+
+The audience and scheduling choices open in small panels. Click outside a panel
+or press Escape to close it. Select **Cancel** to leave without saving changes.
+
+The announcements page uses the same feed of cards for staff and members. Each
+card shows the announcement content and date. Staff also have buttons to create,
+edit, and delete announcements, and can see drafts and scheduled entries.
+Members see only published announcements available to them.
+
+The member home page shows five recent cards below membership information. The announcements feed shows up
+to 100 recent matching announcements.
+
+### Include photos
+
+Use the editor's image button, paste an image, or drag a JPEG, PNG, or GIF file into
+the message. Wait for uploads to finish before saving or publishing. Photos appear
+within the announcement and its email notifications.
+
+If you choose **SMS**, images are sent as picture messages. Unsupported destinations
+may receive a text with an image link instead. Picture-message size limits and usage
+charges apply. See [adding photos to messages](/messages/send-a-message/#add-photos).
+
+## Choose who can read it
+
+With no programs or groups selected, an announcement is available to members at
+your school, including members with inactive or expired memberships.
+
+When you select programs or groups, members must match at least one selected
+audience. For program targeting, an inactive membership still allows the member
+to read the announcement. Selecting several audiences does not require members
+to belong to all of them.
+
+If a selected program or group has no matching members, it does not add anyone
+to the audience. Deleting a selected program or group does not make the
+announcement available to everyone.
+
+Any linked contact with a portal account can also read announcements available
+to that member. This does not grant access to other member information.
+See [What Members Can See](/member-portal/what-members-can-see/).
+
+## Choose who gets notified
+
+With no audience selected, notifications reach members with an active membership.
+Selected programs reach members with an active membership in those programs.
+Selected groups follow the same rules as broadcasts: directly added members and
+members matching a group filter may be inactive, while program-based group
+assignments require an active membership in that program.
+
+Notifications also reach eligible [contacts](/members/contacts/) when
+**Receive Communications** or **Can Manage** is enabled.
+
+Kanri checks the audience when the notification job builds its recipient list,
+after publication or when you choose **Notify again**. For scheduled announcements,
+this is not when you first save the schedule. Shared contact details are combined using
+the same rules as [broadcasts](/messages/send-a-broadcast/#members-and-their-contacts).
+Missing email addresses or phone numbers cannot receive that channel.
+
+Email notifications respect the recipient's marketing email preference for
+your school. Text notifications use the existing SMS sending rules; announcements
+do not add a separate SMS preference.
+
+:::note
+Someone who does not receive a notification may still be able to read the
+announcement in the portal. Notification delivery and portal access are separate.
+:::
+
+### Opt back in to email
+
+Recipients can open **Manage preferences** from an earlier school email, turn
+marketing emails back on, and save their preference. This applies to that email
+address at that school. It does not change other schools' preferences or remove
+a delivery block caused by a bounced address.
+
+## Edit or notify again
+
+Select the **Edit** button on an announcement card, or open the announcement
+and select **Edit**. Editing a published announcement updates its portal content
+without sending another notification. Select **Save changes** when you are finished.
+
+To send another notification deliberately, open the published announcement and
+use **Notify again**. Choose email, text, or both. Kanri builds the eligible
+recipient list again, so it may differ from the original send. The channel
+choices start off for each deliberate resend.
+
+If the detail page shows **Notification setup failed**, correct the messaging
+setup or available usage credits before choosing **Notify again**. Staff with
+message-viewing access can use **Notification progress** to open the
+[Outbox](/messages/outbox/). A setup failure does not hide an already-published
+announcement from members.
+
+## Delete an announcement
+
+Delete an old announcement when it should no longer appear in the portal.
+Select its **Delete** button in the feed or on its detail page, then confirm.
+Deleting a draft or scheduled announcement prevents it from being published.
+Deletion cannot recall email or text messages already sent.
+
+## Next steps
+
+- [Send a broadcast without a portal announcement](/messages/send-a-broadcast/).
+- [Review outgoing messages](/messages/outbox/).
+- [Manage member and guardian contact relationships](/members/contacts/).
+- [Help members access the portal](/troubleshooting/member-portal-access/).

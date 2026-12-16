@@ -1,9 +1,9 @@
 ---
 title: Connected Domains
-description: Connect a domain you own to your school's Kanri app or email.
+description: Connect a domain you own to your school's Kanri app, email, or website.
 ---
 
-A connected domain lets your school use an address you own for the Kanri app or email. You can keep using your school's Kanri subdomain if you do not need a custom domain.
+A connected domain lets your school use an address you own for the Kanri app, email, or website. You can keep using your school's Kanri subdomain if you do not need a custom domain.
 
 Only a school owner can manage domains, and your plan must include custom domains. If the page shows an upgrade notice or the Domains tab is missing, ask your owner about plan access.
 
@@ -27,9 +27,20 @@ For email, select an active sending domain in [Branding](/settings/branding/emai
 
 ## Check setup status
 
-The domain list shows whether a domain is active or pending delegation or verification. A domain's details show the status of its app or email setup. If verification fails, confirm that the record name and value match Kanri exactly, wait for DNS changes to propagate, then choose **Check now** or **Try again**.
+The domain list shows whether a domain is active or pending delegation or verification. A domain's details show the status of its app, email, or website setup. If verification fails, confirm that the record name and value match Kanri exactly, wait for DNS changes to propagate, then choose **Check now** or **Try again**.
 
 If a domain is marked degraded or failed after it was active, review the records at your DNS provider before removing the domain. Removing a domain can interrupt app access or email that uses it.
+
+## Website addresses
+
+To connect a custom website address, add and verify the domain, then add its
+**Website** purpose and choose a ready website. Your plan must include website
+access. Follow the DNS instructions and check the domain's status; choosing an
+address does not by itself publish the site or make the address ready.
+See [Websites](/settings/websites/#choose-a-public-domain).
+Website hosting uses a separate purpose from app access and email.
+Addresses ending in `kanrimemberships.com` are reserved for Kanri services
+and cannot host your school's public website.
 
 ## Next steps
 

@@ -60,14 +60,14 @@ Roles control which areas of your school staff can view or manage. The role edit
 | Manage Purchase Orders | Manage purchase orders. |
 | Manage Terminal | Manage payment-terminal settings and readers. |
 
-## Kai
+## MCP
 
 | Permission | What it allows |
 |---|---|
-| Use Kai | Use Kai when it is enabled for the school. |
-| Manage Kai | Manage Kai settings. This also includes Use Kai. |
+| Use Kai | Connect an MCP app when enabled, subject to consent and other permissions. |
+| Manage Kai | Manage the school's MCP setting and school-specific connection access. This also includes Use Kai. |
 
-Kai permissions do not independently grant access to member, billing, or other school records. Kai remains limited by the staff member's other permissions. See [Create a Custom Role](/settings/roles/create-role/) and [Kai Settings](/settings/kai/).
+These permissions do not independently grant access to member, billing, or other school records. MCP connections remain limited by the staff member's other permissions. See [Create a Custom Role](/settings/roles/create-role/) and [MCP](/settings/external-assistants/).
 
 ## How permissions combine
 
@@ -101,9 +101,10 @@ overrides an interaction's category protection.
 
 Kiosk entry also requires the school to enable
 [attendance-kiosk interactions](/settings/behaviors/kiosk-behaviors/).
-[External assistants](/settings/external-assistants/#allow-an-assistant-to-manage-interactions)
-need separate consent and school approval; those controls do not replace the
-connected staff member's permissions.
+[MCP connections](/settings/external-assistants/#find-and-manage-interactions)
+use the same category permissions as the connected staff member. Creating entries,
+adding follow-ups and changing tags also require action access and follow the
+school's action approval settings.
 
 ## Next steps
 

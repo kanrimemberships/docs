@@ -32,6 +32,7 @@ export default defineConfig({
           collapsed: true,
           items: [
             { label: "All Updates", slug: "whats-new" },
+            { label: "December 16, 2026", slug: "whats-new/2026-12-16" },
             { label: "December 11, 2026", slug: "whats-new/2026-12-11" },
             { label: "November 16, 2026", slug: "whats-new/2026-11-16" },
             { label: "November 14, 2026", slug: "whats-new/2026-11-14" },
@@ -477,6 +478,7 @@ export default defineConfig({
               slug: "messages/reply-and-manage-conversations",
             },
             { label: "Send a Broadcast", slug: "messages/send-a-broadcast" },
+            { label: "Announcements", slug: "messages/announcements" },
             {
               label: "Templates",
               collapsed: true,
@@ -890,9 +892,9 @@ export default defineConfig({
             { label: "Usage", slug: "settings/usage" },
             { label: "Evaluation Forms", slug: "settings/evaluations" },
             { label: "Connected Domains", slug: "settings/domains" },
+            { label: "Websites", slug: "settings/websites" },
             { label: "API Keys", slug: "settings/api-keys" },
-            { label: "External Assistants", slug: "settings/external-assistants" },
-            { label: "Chat with Kai", slug: "settings/kai" },
+            { label: "MCP", slug: "settings/external-assistants" },
             { label: "Kiosk Messages", slug: "settings/kiosk-messages" },
             {
               label: "Branding",

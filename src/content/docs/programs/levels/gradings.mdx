@@ -27,6 +27,29 @@ The linked closed day covers the **start date only**, even when the grading
 window lasts longer. Add separate [closed-day rules](/calendar/closed-days/)
 if normal classes should stop on other dates too.
 
+## Create several future gradings
+
+Use an existing grading as a template when you need several future dates with
+the same programs and promotion settings.
+
+1. Open the grading and select **Create future gradings**.
+2. Choose specific dates, or set a repeating schedule. A recurring schedule
+   must end after a chosen number of gradings or on a chosen date. You can
+   exclude dates such as holidays.
+3. Review the preview. Each date becomes a separate grading, and you can edit
+   each grading's name before creating the batch.
+4. Select **Create gradings**.
+
+Kanri copies the programs, scheduled local time, grading window, and rollover
+setting from the template. The template date is not repeated. Each new grading
+has its own roster and promotion process. A batch can contain up to 100
+gradings.
+
+Creating closed days for the new gradings is optional and off by default. You
+need calendar management permission and the Calendar feature to enable it. If
+selected, Kanri creates a separate closed day for each grading. Review existing
+bookings separately using the [closure checklist](/calendar/school-closure-checklist/).
+
 ## Choose a grading window
 
 The start date and the last day are both included. For example, a grading
@@ -69,8 +92,13 @@ grading instead of expecting everyone to appear in the next event.
 Open a grading to see summary counts and separate, paginated lists:
 
 - **Confirmed eligible** includes members who meet both the minimum-days and attendance requirements, plus anyone manually included. Confirmed attendance is counted through the selected promotion date in the school's time zone.
-- **May be eligible** includes members who meet one requirement but not both. This includes members who have attended enough classes but still need more time at their current level.
+- **May be eligible** includes members who meet one requirement but not both. It can also include an advisory candidate one level below the member's current level when the current and next levels' minimum-days requirements are met by the grading date.
 - **Not met** includes members who meet neither requirement.
+
+Advisory candidates are not confirmed eligible and cannot be promoted from that
+grading. Their next-level class requirement is not checked before promotion.
+After the member advances one level, Kanri checks that level's normal minimum
+days and attendance requirements.
 
 Attendance from other schools counts toward the same membership's grading
 requirements, including classes attended before a program change. Classes
