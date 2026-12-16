@@ -1,6 +1,6 @@
 ---
 title: Configure the Lead Page
-description: How to enable trial class bookings and waiver signing on your Lead Page.
+description: Configure trial class bookings, waiver signing, and optional advertising measurement on your Lead Page.
 ---
 
 import { LinkCard, CardGrid } from "@astrojs/starlight/components";
@@ -8,11 +8,37 @@ import { LinkCard, CardGrid } from "@astrojs/starlight/components";
 
 Once your Lead Page is enabled, you can add two optional steps to the form: **trial class booking** and **waiver signing**. Both are controlled independently from each other and from the Lead Page itself.
 
+You can also choose whether to enable Meta Pixel advertising measurement.
+
 ## Before you start
 
 - You must have the [Lead Page enabled](/lead-management/lead-page/enable-lead-page/) before you can turn on trial bookings or waivers.
 - Trial class booking requires the **Bookings** feature (included on Professional and Enterprise plans).
 - Waiver signing requires the **Documents** feature (included on Professional and Enterprise plans).
+
+## Measure visits and leads from Meta ads
+
+If you use Meta ads, you can add your Meta Pixel ID to measure visits and leads
+on your Lead Page.
+
+1. Go to **Settings → Leads**.
+2. Find **Meta Pixel** and enter your numeric Pixel ID.
+3. Click **Save** in that section. To turn it off, clear the ID and save again.
+
+Visitors can allow or decline advertising measurement in a small prompt at
+the bottom right of the page. If they allow it, Kanri
+sends a page view at the beginning and a lead event after they submit their
+information. For a child or underage visitor, the lead event follows the
+guardian's details. This event does not mean they completed a booking or waiver.
+Visitors can change their choice through **Advertising privacy settings**.
+
+:::caution
+The Meta script runs on the Lead Page after a visitor allows measurement. It can
+access the page address and information entered on the page, including details
+about children. Review your privacy notice, consent practices, and Meta settings
+before enabling it. Check events in Meta Events Manager; consent choices,
+browser blocking, and network problems can prevent events from being counted.
+:::
 
 ## Enabling trial class booking
 
