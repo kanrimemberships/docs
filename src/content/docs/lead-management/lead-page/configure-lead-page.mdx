@@ -6,7 +6,9 @@ description: Configure trial class bookings, waiver signing, and optional advert
 import { LinkCard, CardGrid } from "@astrojs/starlight/components";
 
 
-Once your Lead Page is enabled, you can add two optional steps to the form: **trial class booking** and **waiver signing**. Both are controlled independently from each other and from the Lead Page itself.
+Once your Lead Page is enabled, you can add optional steps for **trial class booking**,
+**waiver signing**, an **evaluation** and a [Coaching Profile](/members/coaching-profiles/).
+Each is controlled separately.
 
 You can also choose whether to enable Meta Pixel advertising measurement.
 
@@ -152,6 +154,27 @@ or bypass [kiosk sign-in rules](/settings/behaviors/kiosk-behaviors/). For a sem
 class in the enrollment program and check those rules before visitors arrive. The membership
 does not automatically end after the seminar.
 :::
+
+## Add an evaluation
+
+1. Enable evaluations and save a form under [Settings → Evaluations](/settings/evaluations/).
+2. Open **Settings → Leads & Intake**.
+3. Turn on **Show Evaluation on Lead Page** and click **Save**.
+
+New leads can complete the form after the waiver step and before Additional Details.
+They can skip it without losing their booking. In Async signing mode, the waiver may
+still be unsigned. Opening the form creates an in-progress evaluation, even if the
+visitor skips it; staff can send a link to finish it later.
+
+For privacy, Kanri does not show an existing lead's evaluation during a new public
+signup. Staff can [send an evaluation link](/members/evaluations/) instead. Forms
+with built-in parent contact, emergency contact or parental family status questions
+also need to be sent by staff.
+
+Because the evaluation step appears only for eligible new leads, its presence can
+indicate whether a matching lead already exists. Some website signups create the
+lead before opening the Lead Page; these also skip the inline form and need a
+staff-sent link.
 
 ## Next steps
 

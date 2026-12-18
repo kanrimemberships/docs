@@ -32,7 +32,7 @@ export default defineConfig({
           collapsed: true,
           items: [
             { label: "All Updates", slug: "whats-new" },
-            { label: "December 16, 2026", slug: "whats-new/2026-12-16" },
+            { label: "December 17, 2026", slug: "whats-new/2026-12-17" },
             { label: "December 11, 2026", slug: "whats-new/2026-12-11" },
             { label: "November 16, 2026", slug: "whats-new/2026-11-16" },
             { label: "November 14, 2026", slug: "whats-new/2026-11-14" },
@@ -97,6 +97,7 @@ export default defineConfig({
             { label: "Interactions", slug: "members/interactions" },
             { label: "Discounts", slug: "members/discounts" },
             { label: "Evaluations", slug: "members/evaluations" },
+            { label: "Coaching Profiles", slug: "members/coaching-profiles" },
             {
               label: "Billing",
               collapsed: true,

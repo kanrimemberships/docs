@@ -7,7 +7,9 @@ Model Context Protocol (MCP) connects compatible apps to Kanri. Access depends o
 school's settings, your permissions, and whether the app supports the connection.
 
 Connected apps can receive school information, including member photos, gallery files,
-[interactions](/members/interactions/) and billing details you are allowed to view.
+[interactions](/members/interactions/), [evaluations](/members/evaluations/) and billing
+details you are allowed to view. Reading evaluation questions and answers requires
+permission to manage members.
 Access starts read-only. Separately authorized action access lets an assistant request
 changes using your school's action controls.
 
@@ -15,7 +17,14 @@ Reviewed actions include member notes and details, programs, levels, classes, co
 calendar events, membership creation and editing, booking creation, rescheduling and cancellation,
 and grading creation, editing and deletion. They also include recording interactions,
 adding follow-ups or corrections, and changing interaction tags. Assistants can request
-email or SMS sends. Non-billing actions default to **Ask**, and each can
+email or SMS sends, including [evaluation links](/members/evaluations/#send-an-evaluation-link).
+If no evaluation exists, Kanri creates one using your configured form.
+Evaluation sends need lead-management features and permission to manage members.
+Assistants can also read [Coaching Profile](/members/coaching-profiles/) questions,
+answers and scores, or request a private invitation email. These need permission
+to manage members and lead-management features. Invitations require Coaching
+Profiles to be enabled and create a pending profile when needed.
+Non-billing actions default to **Ask**, and each can
 be set to **Always allow**. Assistants cannot charge members or directly run workflows
 through this connection.
 
